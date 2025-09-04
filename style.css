@@ -1,0 +1,437 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.container {
+  width: 80%;
+  margin-inline: auto;
+}
+#fokir-home {
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.075), rgba(0, 0, 0, 0.075)),
+    url(./images/slider-02.jpg) center;
+  background-position: cover;
+  color: white;
+}
+.clear-fix {
+  clear: both;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+img {
+  width: 100%;
+}
+button {
+  border: none;
+  color: inherit;
+  background: transparent;
+}
+.nav-text p {
+  font-family: "Cabin", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  font-size: 30px;
+  float: left;
+  margin-top: 20px;
+  color: rgb(168, 17, 17);
+}
+.nav-links {
+  float: right;
+  margin-top: 30px;
+}
+.nav-item {
+  display: inline-block;
+  margin-inline: 10px;
+  font-size: 18px;
+}
+.hhome {
+  color: red;
+}
+.home-content {
+  text-align: center;
+  margin-top: 150px;
+}
+.p1 {
+  font-family: "Cabin", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  font-size: 35px;
+}
+.home-content h1 {
+  font-family: "Merriweather", serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-block: 13px;
+  color: rgb(190, 76, 76);
+  font-size: 80px;
+}
+.p2 {
+  font-size: 35px;
+  font-family: "Times New Roman", Times, serif;
+}
+
+#about {
+  margin-top: 80px;
+}
+.about-img {
+  width: 40%;
+  float: left;
+  border: 5px solid gray;
+  border-radius: 1%;
+  position: relative;
+  z-index: 0;
+}
+.img1 {
+  position: relative;
+  z-index: 1;
+  left: 20px;
+  top: 20px;
+}
+
+.about-content {
+  width: 45%;
+  float: right;
+}
+.clear-fix {
+  clear: both;
+}
+.about-content h2 {
+  font-family: "Merriweather", serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 30px;
+}
+h2::before {
+  content: "l";
+  color: red;
+  margin-right: 10px;
+}
+.about-content p {
+  margin-block: 13px;
+  font-size: 20px;
+  line-height: 1.1;
+}
+.about-list {
+  list-style: none;
+  float: left;
+  margin: 20px;
+}
+.intro {
+  display: inline-block;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: bold;
+  font-size: 20px;
+  padding-block: 12px;
+}
+ul {
+  list-style: none;
+}
+.about-list2 {
+  list-style: none;
+  float: right;
+  margin-top: 20px;
+}
+.intro2 {
+  display: inline-block;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: bold;
+  font-size: 20px;
+  padding-block: 12px;
+}
+.about-list span {
+  font-size: 18px;
+}
+.about-list2 span {
+  font-size: 18px;
+}
+.btns {
+  margin-top: 240px;
+  text-align: center;
+}
+.download {
+  color: white;
+  background-color: red;
+}
+.hier {
+  color: white;
+  background-color: red;
+  margin-inline: 10px;
+}
+.btn {
+  font-size: 18px;
+  padding-block: 10px;
+  padding-inline: 20px;
+}
+.clear-fix {
+  clear: both;
+}
+#our-service {
+  background-color: rgb(212, 248, 236);
+  margin-top: 90px;
+  overflow: auto;
+  padding-bottom: 90px;
+}
+
+.serv-text {
+  text-align: center;
+  margin-block: 60px;
+  overflow: auto;
+  font-family: "Oswald", serif;
+  font-size: 40px;
+}
+.serv-text h2::before {
+  display: none;
+}
+.uidesign {
+  width: 25%;
+  float: left;
+  text-align: center;
+  box-sizing: border-box;
+  padding: 10px;
+}
+.app-dev {
+  width: 25%;
+  float: left;
+  text-align: center;
+  box-sizing: border-box;
+  padding: 10px;
+}
+.product {
+  width: 25%;
+  float: left;
+  text-align: center;
+  box-sizing: border-box;
+  padding: 10px;
+}
+.uxdesign {
+  width: 25%;
+  float: left;
+  text-align: center;
+  box-sizing: border-box;
+  padding: 10px;
+}
+#our-service i {
+  color: red;
+  font-size: 30px;
+}
+#our-service h3 {
+  padding-block: 17px;
+  overflow: auto;
+  font-size: 25px;
+}
+#our-service p {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 18px;
+}
+.uxdesign:hover {
+  background-color: white;
+  box-shadow: 0 0 15px rgba(58, 56, 56, 0.5);
+}
+.uidesign:hover {
+  background-color: white;
+  box-shadow: 0 0 15px rgba(58, 56, 56, 0.5);
+}
+.app-dev:hover {
+  background-color: white;
+  box-shadow: 0 0 15px rgba(58, 56, 56, 0.5);
+}
+.product:hover {
+  background-color: white;
+  box-shadow: 0 0 15px rgba(58, 56, 56, 0.5);
+}
+#our-port {
+  margin-top: 80px;
+  overflow: auto;
+  padding-bottom: 80px;
+  overflow: auto;
+}
+.port-text {
+  text-align: center;
+  padding-bottom: 50px;
+  overflow: auto;
+  font-family: "Oswald", serif;
+  font-size: 40px;
+}
+
+.port-text h2::before {
+  display: none;
+}
+.port-links {
+  text-align: center;
+}
+.links {
+  display: inline-block;
+  margin-inline: 15px;
+  font-size: 18px;
+  padding-bottom: 20px;
+  overflow: auto;
+}
+.item {
+  width: 33%;
+  float: left;
+  box-sizing: border-box;
+  padding: 10px;
+  overflow: auto;
+}
+#center {
+  margin-top: 80px;
+  overflow: auto;
+  background-color: rgb(183, 255, 231);
+  padding-bottom: 50px;
+}
+.item1 {
+  width: 25%;
+  float: left;
+  text-align: center;
+  padding-top: 60px;
+  overflow: auto;
+}
+.item1 i {
+  font-size: 30px;
+  color: red;
+}
+.item1 h3 {
+  font-size: 20px;
+  padding-block: 18px;
+  overflow: auto;
+  font-weight: 800;
+}
+.item1 p {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 18px;
+}
+#card {
+  margin-top: 80px;
+  overflow: auto;
+  padding-bottom: 80px;
+}
+#card h2 {
+  text-align: center;
+  font-family: "Oswald", serif;
+  font-size: 40px;
+}
+#card h2::before {
+  display: none;
+}
+.card1 {
+  background-color: rgb(230, 163, 163);
+  padding-bottom: 80px;
+  margin-top: 20px;
+}
+.card-img {
+  position: relative;
+}
+.card-img img {
+  float: left;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  position: absolute;
+  top: 30px;
+  left: 20px;
+}
+.card-content {
+  float: right;
+  width: 80%;
+  padding-top: 30px;
+}
+.card-content h3 {
+  font-family: "Oswald", serif;
+  font-size: 30px;
+}
+.card-content p {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 18px;
+}
+#contact-us {
+  margin-top: 80px;
+  padding-bottom: 80px;
+  overflow: auto;
+}
+.cont-text {
+  text-align: center;
+  font-family: "Oswald", serif;
+  font-size: 40px;
+}
+.cont-text h2::before {
+  display: none;
+}
+.form1 {
+  margin-top: 59px;
+  overflow: auto;
+}
+.name input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  resize: vertical;
+}
+.e-mail input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  resize: vertical;
+}
+
+.subject input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  resize: vertical;
+}
+
+.text-area textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  resize: vertical;
+}
+.send {
+  background-color: RED;
+  color: white;
+  margin-top: 15px;
+  overflow: auto;
+}
+#footer {
+  margin-top: 70px;
+  overflow: auto;
+  background-color: rgb(49, 13, 13);
+  padding-block: 50px;
+}
+.icon {
+  text-align: center;
+  font-size: 20px;
+  color: white;
+  overflow: auto;
+}
+.icon2 {
+  padding-inline: 10px;
+}
+.foot-text {
+  text-align: center;
+  color: white;
+  margin-top: 15px;
+  overflow: auto;
+}
